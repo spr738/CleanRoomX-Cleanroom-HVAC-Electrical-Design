@@ -1,0 +1,8 @@
+{
+  "project": "Illustrative cleanroom suite",
+  "rooms": [
+    {"name": "Gowning", "length_m": 4, "width_m": 3, "height_m": 3, "ach": 15, "sensible_load_kw": 2.0, "target_pressure_pa": 10},
+    {"name": "Assembly", "length_m": 8, "width_m": 6, "height_m": 3, "ach": 25, "sensible_load_kw": 8.5, "target_pressure_pa": 20},
+    {"name": "Airlock", "length_m": 3, "width_m": 2.5, "height_m": 3, "ach": 20, "sensible_load_kw": 1.2, "target_pressure_pa": 15}
+  ]
+}
